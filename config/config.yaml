@@ -40,7 +40,7 @@ app:
 # 详细时间线图请查看 config/timeline.yaml
 # ===============================================================
 schedule:
-  enabled: true                        # 是否启用调度系统（true=启用, false=关闭，默认关闭）
+  enabled: false                        # 是否启用调度系统（true=启用, false=关闭，默认关闭）
   preset: "morning_evening"             # 预设模板名称（见上方说明）
 
 
@@ -462,20 +462,20 @@ storage:
   # 数据格式选项
   formats:
     sqlite: true                      # 主存储（必须保持 true，请勿关闭）
-    txt: false                        # 是否生成 TXT 快照（true=生成, false=不生成）
+    txt: true                        # 是否生成 TXT 快照（true=生成, false=不生成）
     html: true                        # 是否生成 HTML 报告（true=生成, false=不生成）
                                       # ⚠️ 邮件推送或者需要看网页版报告必须设为 true
 
   # 本地存储配置
   local:
     data_dir: "output"                # 数据目录
-    retention_days: 90                 # 保留天数（0=永久保留）
+    retention_days: 30                 # 保留天数（0=永久保留）
 
   # 远程存储配置（S3 兼容协议）
   # 支持: Cloudflare R2, 阿里云 OSS, 腾讯云 COS, AWS S3, MinIO 等
   # 建议将敏感信息配置在 GitHub Secrets 或环境变量中
   remote:
-    retention_days: 90                 # 保留天数（0=永久保留）
+    retention_days: 60                 # 保留天数（0=永久保留）
 
     # S3 兼容配置（或使用环境变量 S3_ENDPOINT_URL 等）
     endpoint_url: ""                  # 服务端点
