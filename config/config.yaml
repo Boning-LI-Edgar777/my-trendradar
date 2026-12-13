@@ -150,12 +150,12 @@ rss:
     # ══ 一、国家政策（最高优先级） ══
     - id: "gov-zuixin"
       name: "中国政府网·最新政策"
-      url: "https://rsshub.rssforever.com/gov/zhengce/zuixin"
+      url: "https://hub.slarker.me/gov/zhengce/zuixin"
       max_age_days: 7
 
     - id: "gov-govall"
       name: "中国政府网·信息稿件"
-      url: "https://rsshub.rssforever.com/gov/zhengce/govall"
+      url: "https://rsshub.ktachibana.party/gov/zhengce/govall"
       max_age_days: 7
 
     - id: "people-politics"
@@ -166,7 +166,7 @@ rss:
     # ══ 二、部门政策（央行 / 发改委 / 统计 / 证监会 / 工信） ══
     - id: "pbc-goutong"
       name: "中国人民银行·沟通交流"
-      url: "https://rsshub.rssforever.com/gov/pbc/goutongjiaoliu"
+      url: "https://rsshub.ktachibana.party/gov/pbc/goutongjiaoliu"
       max_age_days: 7
 
     - id: "pbc-zcyj"
@@ -236,9 +236,9 @@ rss:
       name: "中新网·国内"
       url: "https://www.chinanews.com.cn/rss/china.xml"
 
-    - id: "yahoo-finance"
-      name: "雅虎财经"
-      url: "https://finance.yahoo.com/news/rssindex"
+    - id: "cnbc-top"
+      name: "CNBC·美国财经要闻"
+      url: "https://www.cnbc.com/id/100003114/device/rss/rss.html"
 
     # 自定义源示例
     # - id: "custom-feed"
